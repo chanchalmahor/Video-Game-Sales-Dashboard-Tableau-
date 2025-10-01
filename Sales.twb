@@ -1,0 +1,630 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20252.25.0514.2217                               -->
+<workbook original-version='18.1' source-build='2025.2.0 (20252.25.0514.2217)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AnimationOnByDefault />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource hasconnection='false' inline='true' name='Parameters' version='18.1'>
+      <aliases enabled='yes' />
+      <column caption='Zone Sales' datatype='string' name='[Parameter 1]' param-domain-type='list' role='measure' type='nominal' value='&quot;Other Sales&quot;'>
+        <calculation class='tableau' formula='&quot;Other Sales&quot;' />
+        <members>
+          <member value='&quot;EU Sales&quot;' />
+          <member value='&quot;Global Sales&quot;' />
+          <member value='&quot;JP Sales&quot;' />
+          <member value='&quot;NA Sales&quot;' />
+          <member value='&quot;Other Sales&quot;' />
+        </members>
+      </column>
+    </datasource>
+    <datasource caption='vgsales' inline='true' name='federated.0z4wz7x1j1vhuz12wx08o1pn2o5j' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='vgsales' name='textscan.1dyqbf61uq54vx1gsf66s0v7on8b'>
+            <connection class='textscan' directory='C:/Users/hp/Downloads/archive' filename='vgsales.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.1dyqbf61uq54vx1gsf66s0v7on8b' name='vgsales.csv' table='[vgsales#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+            <column datatype='integer' name='Rank' ordinal='0' />
+            <column datatype='string' name='Name' ordinal='1' />
+            <column datatype='string' name='Platform' ordinal='2' />
+            <column datatype='integer' name='Year' ordinal='3' />
+            <column datatype='string' name='Genre' ordinal='4' />
+            <column datatype='string' name='Publisher' ordinal='5' />
+            <column datatype='real' name='NA_Sales' ordinal='6' />
+            <column datatype='real' name='EU_Sales' ordinal='7' />
+            <column datatype='real' name='JP_Sales' ordinal='8' />
+            <column datatype='real' name='Other_Sales' ordinal='9' />
+            <column datatype='real' name='Global_Sales' ordinal='10' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[vgsales.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;₹&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_IN&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Rank</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Rank]</local-name>
+            <parent-name>[vgsales.csv]</parent-name>
+            <remote-alias>Rank</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[vgsales.csv_3561A22B85FA453DBFE46D8A0D585D65]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Name]</local-name>
+            <parent-name>[vgsales.csv]</parent-name>
+            <remote-alias>Name</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[vgsales.csv_3561A22B85FA453DBFE46D8A0D585D65]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Platform</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Platform]</local-name>
+            <parent-name>[vgsales.csv]</parent-name>
+            <remote-alias>Platform</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[vgsales.csv_3561A22B85FA453DBFE46D8A0D585D65]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Year</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Year]</local-name>
+            <parent-name>[vgsales.csv]</parent-name>
+            <remote-alias>Year</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[vgsales.csv_3561A22B85FA453DBFE46D8A0D585D65]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Genre</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Genre]</local-name>
+            <parent-name>[vgsales.csv]</parent-name>
+            <remote-alias>Genre</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[vgsales.csv_3561A22B85FA453DBFE46D8A0D585D65]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Publisher</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Publisher]</local-name>
+            <parent-name>[vgsales.csv]</parent-name>
+            <remote-alias>Publisher</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[vgsales.csv_3561A22B85FA453DBFE46D8A0D585D65]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>NA_Sales</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[NA_Sales]</local-name>
+            <parent-name>[vgsales.csv]</parent-name>
+            <remote-alias>NA_Sales</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[vgsales.csv_3561A22B85FA453DBFE46D8A0D585D65]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>EU_Sales</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[EU_Sales]</local-name>
+            <parent-name>[vgsales.csv]</parent-name>
+            <remote-alias>EU_Sales</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[vgsales.csv_3561A22B85FA453DBFE46D8A0D585D65]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>JP_Sales</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[JP_Sales]</local-name>
+            <parent-name>[vgsales.csv]</parent-name>
+            <remote-alias>JP_Sales</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[vgsales.csv_3561A22B85FA453DBFE46D8A0D585D65]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Other_Sales</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Other_Sales]</local-name>
+            <parent-name>[vgsales.csv]</parent-name>
+            <remote-alias>Other_Sales</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[vgsales.csv_3561A22B85FA453DBFE46D8A0D585D65]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Global_Sales</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Global_Sales]</local-name>
+            <parent-name>[vgsales.csv]</parent-name>
+            <remote-alias>Global_Sales</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[vgsales.csv_3561A22B85FA453DBFE46D8A0D585D65]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Zone Sales' datatype='real' name='[Calculation_387028151979474944]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='CASE [Parameters].[Parameter 1]&#13;&#10;WHEN &quot;EU Sales&quot; THEN [EU_Sales]&#13;&#10;WHEN &quot;Global Sales&quot; THEN [Global_Sales]&#13;&#10;WHEN &quot;JP Sales&quot; THEN [JP_Sales]&#13;&#10;WHEN &quot;NA Sales&quot; THEN [NA_Sales]&#13;&#10;WHEN &quot;Other Sales&quot; THEN [Other_Sales]&#13;&#10;END' />
+      </column>
+      <column caption='EU Sales' datatype='real' name='[EU_Sales]' role='measure' type='quantitative' />
+      <column caption='Global Sales' datatype='real' name='[Global_Sales]' role='measure' type='quantitative' />
+      <column caption='JP Sales' datatype='real' name='[JP_Sales]' role='measure' type='quantitative' />
+      <column caption='NA Sales' datatype='real' name='[NA_Sales]' role='measure' type='quantitative' />
+      <column caption='Other Sales' datatype='real' name='[Other_Sales]' role='measure' type='quantitative' />
+      <column datatype='integer' name='[Year]' role='dimension' type='quantitative' />
+      <column caption='vgsales.csv' datatype='table' name='[__tableau_internal_object_id__].[vgsales.csv_3561A22B85FA453DBFE46D8A0D585D65]' role='measure' type='quantitative' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/hp/AppData/Local/Temp/TableauTemp/#TableauTemp_1vobkcg09d39qd190p9jj093xjdy.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='09/30/2025 12:35:14 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>Rank</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Rank]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Rank</remote-alias>
+              <ordinal>0</ordinal>
+              <family>vgsales.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>16598</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[vgsales.csv_3561A22B85FA453DBFE46D8A0D585D65]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Name</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Name]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Name</remote-alias>
+              <ordinal>1</ordinal>
+              <family>vgsales.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>7054</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[vgsales.csv_3561A22B85FA453DBFE46D8A0D585D65]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Platform</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Platform]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Platform</remote-alias>
+              <ordinal>2</ordinal>
+              <family>vgsales.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>23</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[vgsales.csv_3561A22B85FA453DBFE46D8A0D585D65]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Year</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Year]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Year</remote-alias>
+              <ordinal>3</ordinal>
+              <family>vgsales.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>53</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[vgsales.csv_3561A22B85FA453DBFE46D8A0D585D65]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Genre</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Genre]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Genre</remote-alias>
+              <ordinal>4</ordinal>
+              <family>vgsales.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>12</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[vgsales.csv_3561A22B85FA453DBFE46D8A0D585D65]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Publisher</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Publisher]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Publisher</remote-alias>
+              <ordinal>5</ordinal>
+              <family>vgsales.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>444</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[vgsales.csv_3561A22B85FA453DBFE46D8A0D585D65]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>NA_Sales</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[NA_Sales]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>NA_Sales</remote-alias>
+              <ordinal>6</ordinal>
+              <family>vgsales.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>349</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[vgsales.csv_3561A22B85FA453DBFE46D8A0D585D65]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>EU_Sales</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[EU_Sales]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>EU_Sales</remote-alias>
+              <ordinal>7</ordinal>
+              <family>vgsales.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>246</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[vgsales.csv_3561A22B85FA453DBFE46D8A0D585D65]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>JP_Sales</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[JP_Sales]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>JP_Sales</remote-alias>
+              <ordinal>8</ordinal>
+              <family>vgsales.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>191</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[vgsales.csv_3561A22B85FA453DBFE46D8A0D585D65]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Other_Sales</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Other_Sales]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Other_Sales</remote-alias>
+              <ordinal>9</ordinal>
+              <family>vgsales.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>111</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[vgsales.csv_3561A22B85FA453DBFE46D8A0D585D65]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Global_Sales</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Global_Sales]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Global_Sales</remote-alias>
+              <ordinal>10</ordinal>
+              <family>vgsales.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>487</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[vgsales.csv_3561A22B85FA453DBFE46D8A0D585D65]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout common-percentage='0.675159' dim-ordering='alphabetic' measure-ordering='alphabetic' parameter-percentage='0.324841' show-structure='true' user-set-layout-v2='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <datasource-dependencies datasource='Parameters'>
+        <column caption='Zone Sales' datatype='string' name='[Parameter 1]' param-domain-type='list' role='measure' type='nominal' value='&quot;Other Sales&quot;'>
+          <calculation class='tableau' formula='&quot;Other Sales&quot;' />
+        </column>
+      </datasource-dependencies>
+      <object-graph>
+        <objects>
+          <object caption='vgsales.csv' id='vgsales.csv_3561A22B85FA453DBFE46D8A0D585D65'>
+            <properties context=''>
+              <relation connection='textscan.1dyqbf61uq54vx1gsf66s0v7on8b' name='vgsales.csv' table='[vgsales#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+                  <column datatype='integer' name='Rank' ordinal='0' />
+                  <column datatype='string' name='Name' ordinal='1' />
+                  <column datatype='string' name='Platform' ordinal='2' />
+                  <column datatype='integer' name='Year' ordinal='3' />
+                  <column datatype='string' name='Genre' ordinal='4' />
+                  <column datatype='string' name='Publisher' ordinal='5' />
+                  <column datatype='real' name='NA_Sales' ordinal='6' />
+                  <column datatype='real' name='EU_Sales' ordinal='7' />
+                  <column datatype='real' name='JP_Sales' ordinal='8' />
+                  <column datatype='real' name='Other_Sales' ordinal='9' />
+                  <column datatype='real' name='Global_Sales' ordinal='10' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Sheet 1'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='vgsales' name='federated.0z4wz7x1j1vhuz12wx08o1pn2o5j' />
+            <datasource name='Parameters' />
+          </datasources>
+          <datasource-dependencies datasource='Parameters'>
+            <column caption='Zone Sales' datatype='string' name='[Parameter 1]' param-domain-type='list' role='measure' type='nominal' value='&quot;Other Sales&quot;'>
+              <calculation class='tableau' formula='&quot;Other Sales&quot;' />
+            </column>
+          </datasource-dependencies>
+          <datasource-dependencies datasource='federated.0z4wz7x1j1vhuz12wx08o1pn2o5j'>
+            <column caption='Zone Sales' datatype='real' name='[Calculation_387028151979474944]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='CASE [Parameters].[Parameter 1]&#13;&#10;WHEN &quot;EU Sales&quot; THEN [EU_Sales]&#13;&#10;WHEN &quot;Global Sales&quot; THEN [Global_Sales]&#13;&#10;WHEN &quot;JP Sales&quot; THEN [JP_Sales]&#13;&#10;WHEN &quot;NA Sales&quot; THEN [NA_Sales]&#13;&#10;WHEN &quot;Other Sales&quot; THEN [Other_Sales]&#13;&#10;END' />
+            </column>
+            <column caption='EU Sales' datatype='real' name='[EU_Sales]' role='measure' type='quantitative' />
+            <column caption='Global Sales' datatype='real' name='[Global_Sales]' role='measure' type='quantitative' />
+            <column caption='JP Sales' datatype='real' name='[JP_Sales]' role='measure' type='quantitative' />
+            <column caption='NA Sales' datatype='real' name='[NA_Sales]' role='measure' type='quantitative' />
+            <column caption='Other Sales' datatype='real' name='[Other_Sales]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[Year]' role='dimension' type='quantitative' />
+            <column-instance column='[Year]' derivation='None' name='[none:Year:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_387028151979474944]' derivation='Sum' name='[sum:Calculation_387028151979474944:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='quantitative' column='[federated.0z4wz7x1j1vhuz12wx08o1pn2o5j].[none:Year:qk]' included-values='non-null' />
+          <slices>
+            <column>[federated.0z4wz7x1j1vhuz12wx08o1pn2o5j].[none:Year:qk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>[federated.0z4wz7x1j1vhuz12wx08o1pn2o5j].[sum:Calculation_387028151979474944:qk]</rows>
+        <cols>[federated.0z4wz7x1j1vhuz12wx08o1pn2o5j].[none:Year:qk]</cols>
+      </table>
+      <simple-id uuid='{9FA74E16-0503-4E77-A2A4-D06F8CB2066C}' />
+    </worksheet>
+  </worksheets>
+  <windows saved-dpi-scale-factor='1.25' source-height='37'>
+    <window class='worksheet' maximized='true' name='Sheet 1'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card mode='compact' param='[Parameters].[Parameter 1]' type='parameter' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[Parameters].[Parameter 1]</field>
+            <field>[federated.0z4wz7x1j1vhuz12wx08o1pn2o5j].[none:Year:qk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{6DCC5E11-41B9-4030-BD7A-FF07285C50F3}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Sheet 1' width='192'>
+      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
+      AAAASUVORK5CYII=
+    </thumbnail>
+  </thumbnails>
+</workbook>
